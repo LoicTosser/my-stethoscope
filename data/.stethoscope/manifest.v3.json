@@ -1,10 +1,10 @@
 {
   "format": 3,
-  "generatedAt": "2026-12-01T15:22:02.722Z",
+  "generatedAt": "2026-12-02T21:00:18.760Z",
   "generator": {
     "actionVersion": "1.2.11",
     "integrationsVersion": "2.4.5",
-    "sourceSha": "a1b0c15b4cc1a9b88a4d291acb2789a25e712a93"
+    "sourceSha": "4011f383b626e386a9ab499dcb19254843eae01e"
   },
   "adapters": [
     {
@@ -49,10 +49,7 @@
     }
   ],
   "v2Files": {
-    "rescuetime-time-tracking/api.json": "4d01151234e43efc848c6a7499d7eb87f6dc4954b768a4cdf8a1cf605dab9af9",
-    "rescuetime-time-tracking/daily/2026/12/01/top-categories.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-    "rescuetime-time-tracking/daily/2026/12/01/top-overview.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-    "rescuetime-time-tracking/summary/top-categories/days/2026/12.json": "d9bac0a14437375dcfecd96da082397b11708b14af291889d7015973e5c5369f",
-    "rescuetime-time-tracking/summary/top-overview/days/2026/12.json": "d9bac0a14437375dcfecd96da082397b11708b14af291889d7015973e5c5369f"
+    "rescuetime-time-tracking/daily/2026/12/02/top-categories.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "rescuetime-time-tracking/daily/2026/12/02/top-overview.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
   }
 }
